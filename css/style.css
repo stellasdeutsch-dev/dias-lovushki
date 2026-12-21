@@ -56,14 +56,14 @@ ul,ol{list-style:none}
 .head{margin-bottom:clamp(36px,5vw,64px);position:relative}
 
 /* buttons */
-.btn{--ring:var(--blue);position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:0 clamp(28px,3vw,42px);border-radius:999px;background:var(--blue);color:#fff;font:600 13px/1 var(--text);letter-spacing:.16em;text-transform:uppercase;text-align:center;hyphens:none;
+.btn{--ring:var(--blue);position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:0 clamp(28px,3vw,42px);border-radius:999px;background:var(--blue);color:#fff;font:600 13px/1 var(--text);text-align:center;hyphens:none;
   box-shadow:0 0 0 4px var(--bg,#fff),0 0 0 5.5px var(--ring);transition:background .25s,box-shadow .25s,translate .25s}
 .btn::before{content:"";position:absolute;top:2px;left:50%;translate:-50% 0;width:34px;height:2px;border-radius:2px;background:#ffffffb0}
 .btn:hover{background:var(--blue2);box-shadow:0 0 0 7px var(--bg,#fff),0 0 0 8.5px var(--blue2)}
 .btn:active{translate:0 1px}
 .btn.big{min-height:66px;font-size:14px}
 .btn.sm{min-height:46px;font-size:11.5px;padding:0 22px;box-shadow:none}.btn.sm::before{display:none}.btn.sm:hover{box-shadow:none}
-.lnk{display:inline-flex;align-items:center;gap:8px;font:600 13px/1.2 var(--text);letter-spacing:.2em;text-transform:uppercase;padding-bottom:8px;border-bottom:1.5px solid var(--blue);color:var(--fg);transition:color .2s,border-color .2s;hyphens:none}
+.lnk{display:inline-flex;align-items:center;gap:8px;font:600 13px/1.2 var(--text);padding-bottom:8px;border-bottom:1.5px solid var(--blue);color:var(--fg);transition:color .2s,border-color .2s;hyphens:none}
 .lnk:hover{color:var(--blue2);border-color:var(--blue2)}
 .cta{display:flex;flex-wrap:wrap;gap:22px 30px;align-items:center;justify-content:center;margin-top:clamp(36px,4vw,56px)}
 .say{width:36px;height:36px;border-radius:50%;display:inline-grid;place-items:center;flex:none;background:var(--blue);color:#fff;transition:background .2s,scale .2s;font-size:14px}
