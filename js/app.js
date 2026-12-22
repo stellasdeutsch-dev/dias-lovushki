@@ -136,7 +136,6 @@
   /* двенадцать месяцев заполняются за прокруткой */
   $$('.lane').forEach(function(l){ G.fromTo($$('li',l),{scale:.25,rotation:-60},{scale:1,rotation:0,stagger:.08,duration:.3,ease:'back.out(2)',scrollTrigger:scrub(l,'top 90%','top 44%')}); });
   G.fromTo('.road li',{y:function(i){ return 30+i*16; },rotation:function(i){ return i%2?6:-6; }},{y:0,rotation:0,stagger:.1,ease:'none',scrollTrigger:scrub('.road','top 96%','top 60%')});
-  G.fromTo('.host img',{scale:1.08},{scale:1,ease:'none',scrollTrigger:scrub('.host','top 95%','top 35%')});
   G.fromTo('.shots figure',{x:function(i){ return (i?1:-1)*(phone?24:90); },rotation:function(i){ return i?5:-5; }},{x:0,rotation:0,ease:'none',scrollTrigger:scrub('.shots','top 96%','top 55%')});
   G.fromTo('.facts li',{scale:.6,rotation:-8},{scale:1,rotation:0,duration:.6,ease:'back.out(2.2)',stagger:.12,clearProps:'transform',scrollTrigger:{trigger:'.facts',start:'top 92%',once:true}});
 
